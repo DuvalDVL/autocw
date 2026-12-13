@@ -1,6 +1,6 @@
 title: Auto C&W
 email: contact@auto-cw.com
-description: "Le Studio de Detailing Ultime à Sallanches. Protection Céramique, Film PPF, Polissage et Rénovation Esthétique Premium pour votre automobile."
+description: "Le Studio de Detailing Ultime à Sallanches. Protection Céramique, Polissage et Rénovation Esthétique Premium pour votre automobile."
 author: "Duval DVL"
 
 # --- CONFIGURATION URL ---
@@ -14,6 +14,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap 
+  - jekyll-redirect-from
   
 # --- DONNÉES ENTREPRISE ---
 company:

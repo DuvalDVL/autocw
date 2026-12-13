@@ -7,7 +7,7 @@ permalink: /detailing-auto-megeve/
 
 <section class="hero-subpage">
   <div class="hero-overlay"></div>
-  <img src="{{ site.baseurl }}/assets/img/detailing-auto-sallanches-ceramique-ppf-auto-cw-home.webp" alt="Detailing Megève" class="hero-bg">
+  <img src="{{ site.baseurl }}/assets/img/detailing-auto-sallanches-ceramique-auto-cw-home.webp" alt="Detailing Megève" class="hero-bg">
   <div class="container hero-content">
     <h1 style="font-size: clamp(1.8rem, 6vw, 3.5rem);">DETAILING AUTO <span class="text-orange">MEGÈVE</span></h1>
     <p style="max-width: 800px; margin: 0 auto;">Le studio Auto C&W accompagne les propriétaires de véhicules d'exception à Megève pour une préservation esthétique absolue.</p>
@@ -20,7 +20,7 @@ permalink: /detailing-auto-megeve/
       <div class="quality-text-side">
         <h2 style="font-size: clamp(1.8rem, 5vw, 2.8rem);">Expertise Premium au pied du <span class="text-orange">Mont-Blanc</span></h2>
         <p>Situé à quelques minutes de <strong>Megève</strong>, notre atelier reçoit quotidiennement des véhicules exigeant un soin particulier. Les conditions climatiques de montagne (sel, neige, UV intenses) mettent les carrosseries à rude épreuve.</p>
-        <p>Nous proposons des solutions de <strong>protection céramique</strong> et de <strong>film PPF</strong> spécifiquement adaptés pour protéger votre investissement contre les agressions hivernales et les impacts de gravillons.</p>
+        <p>Nous proposons des solutions de <strong>protection céramique</strong> spécifiquement adaptée pour protéger votre investissement contre les agressions hivernales (sel, neige, UV).</p>
         <a href="{{ site.baseurl }}/contact/" class="btn btn-orange">Demander un devis personnalisé</a>
       </div>
       <div class="quality-image-side">

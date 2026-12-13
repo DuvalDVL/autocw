@@ -7,7 +7,7 @@ permalink: /detailing-auto-passy/
 
 <section class="hero-subpage">
   <div class="hero-overlay"></div>
-  <img src="{{ site.baseurl }}/assets/img/detailing-auto-sallanches-ceramique-ppf-auto-cw-home.webp" alt="Detailing Auto Passy" class="hero-bg" fetchpriority="high">
+  <img src="{{ site.baseurl }}/assets/img/detailing-auto-sallanches-ceramique-auto-cw-home.webp" alt="Detailing Auto Passy" class="hero-bg" fetchpriority="high">
   <div class="container hero-content">
     <h1 style="font-size: clamp(1.5rem, 7vw, 4rem); word-wrap: break-word; width: 100%; max-width: 100vw;">
       DETAILING <span class="text-orange">PASSY</span>

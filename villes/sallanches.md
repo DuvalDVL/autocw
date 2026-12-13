@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Detailing Auto & Protection Céramique Sallanches | Auto C&W
-description: "Studio de Detailing professionnel à Sallanches. Polissage, protection céramique, PPF et nettoyage chirurgical. Votre expert esthétique automobile au Pays du Mont-Blanc."
+description: "Studio de Detailing professionnel à Sallanches. Polissage, protection céramique et nettoyage chirurgical. Votre expert esthétique automobile au Pays du Mont-Blanc."
 permalink: /detailing-auto-sallanches/
 ---
 
 <section class="hero-subpage">
   <div class="hero-overlay"></div>
-  <img src="{{ site.baseurl }}/assets/img/detailing-auto-sallanches-ceramique-ppf-auto-cw-home.webp" alt="Studio Auto C&W Sallanches" class="hero-bg" fetchpriority="high">
+  <img src="{{ site.baseurl }}/assets/img/detailing-auto-sallanches-ceramique-auto-cw-home.webp" alt="Studio Auto C&W Sallanches" class="hero-bg" fetchpriority="high">
   <div class="container hero-content">
     <h1 style="font-size: clamp(1.5rem, 7vw, 4rem); word-wrap: break-word; width: 100%; max-width: 100vw;">
       DETAILING <span class="text-orange">SALLANCHES</span>
